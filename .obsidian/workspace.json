@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Execises/Exercise-notes.md",
+                "file": "Daily-Log/day-1.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Exercise-notes"
+              "title": "day-1"
             }
           }
         ]
@@ -199,7 +199,7 @@
       "bases:Create new base": false
     }
   },
-  "active": "1875d949ded17ef3",
+  "active": "d75f1416a499810c",
   "lastOpenFiles": [
     "Execises/Exercise-notes.md",
     "GitHub/github-basics.md.md",
